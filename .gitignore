@@ -24,3 +24,6 @@ outputs/checkpoints/
 # OS
 .DS_Store
 Thumbs.db
+# Local model checkpoints
+/models/
+*.pth
