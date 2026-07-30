@@ -1,0 +1,26 @@
+# Data
+data/
+*.zip
+
+# Model weights
+*.pth
+*.pt
+*.ckpt
+
+# Python
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Env
+.venv/
+env/
+.env
+
+# Large outputs
+outputs/raw/
+outputs/checkpoints/
+
+# OS
+.DS_Store
+Thumbs.db

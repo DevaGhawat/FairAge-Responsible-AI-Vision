@@ -1,0 +1,301 @@
+age,gender,race,true_age,pred_age,confidence,policy_decision,manual_fallback,false_adult_risk
+10-19,Male,Latino_Hispanic,10-19,30-39,0.55615234375,manual_check_low_confidence,True,False
+30-39,Female,Middle Eastern,30-39,20-29,0.56005859375,manual_check_low_confidence,True,False
+20-29,Female,Latino_Hispanic,20-29,20-29,0.462646484375,manual_check_low_confidence,True,False
+3-9,Female,East Asian,3-9,3-9,0.86865234375,manual_check_young_or_uncertain,True,False
+30-39,Female,Latino_Hispanic,30-39,20-29,0.63623046875,manual_check_low_confidence,True,False
+20-29,Female,Indian,20-29,10-19,0.328125,manual_check_low_confidence,True,False
+30-39,Male,Black,30-39,30-39,0.306396484375,manual_check_low_confidence,True,False
+30-39,Male,White,30-39,30-39,0.494140625,manual_check_low_confidence,True,False
+40-49,Male,White,40-49,40-49,0.5791015625,manual_check_low_confidence,True,False
+30-39,Male,Southeast Asian,30-39,40-49,0.452392578125,manual_check_low_confidence,True,False
+20-29,Male,East Asian,20-29,20-29,0.64990234375,manual_check_low_confidence,True,False
+30-39,Male,Black,30-39,30-39,0.53857421875,manual_check_low_confidence,True,False
+20-29,Female,East Asian,20-29,20-29,0.52001953125,manual_check_low_confidence,True,False
+30-39,Female,Indian,30-39,20-29,0.395263671875,manual_check_low_confidence,True,False
+50-59,Male,White,50-59,60-69,0.389892578125,manual_check_low_confidence,True,False
+30-39,Female,Black,30-39,20-29,0.55419921875,manual_check_low_confidence,True,False
+20-29,Male,Middle Eastern,20-29,20-29,0.418701171875,manual_check_low_confidence,True,False
+10-19,Female,Southeast Asian,10-19,10-19,0.493408203125,manual_check_low_confidence,True,False
+40-49,Male,White,40-49,30-39,0.35986328125,manual_check_low_confidence,True,False
+30-39,Female,Indian,30-39,20-29,0.4814453125,manual_check_low_confidence,True,False
+20-29,Female,White,20-29,30-39,0.384521484375,manual_check_low_confidence,True,False
+3-9,Male,Latino_Hispanic,3-9,10-19,0.449462890625,manual_check_low_confidence,True,False
+20-29,Male,Middle Eastern,20-29,20-29,0.572265625,manual_check_low_confidence,True,False
+20-29,Male,Southeast Asian,20-29,20-29,0.387939453125,manual_check_low_confidence,True,False
+30-39,Male,White,30-39,30-39,0.435791015625,manual_check_low_confidence,True,False
+10-19,Female,Southeast Asian,10-19,20-29,0.455322265625,manual_check_low_confidence,True,False
+40-49,Female,Latino_Hispanic,40-49,20-29,0.357421875,manual_check_low_confidence,True,False
+40-49,Female,White,40-49,40-49,0.255859375,manual_check_low_confidence,True,False
+20-29,Female,Latino_Hispanic,20-29,20-29,0.46044921875,manual_check_low_confidence,True,False
+3-9,Male,Black,3-9,10-19,0.48779296875,manual_check_low_confidence,True,False
+more than 70,Female,Black,more than 70,more than 70,0.98046875,assistive_adult_bucket,False,False
+30-39,Female,Southeast Asian,30-39,30-39,0.34619140625,manual_check_low_confidence,True,False
+30-39,Male,East Asian,30-39,30-39,0.373779296875,manual_check_low_confidence,True,False
+3-9,Male,East Asian,3-9,3-9,0.69775390625,manual_check_low_confidence,True,False
+40-49,Male,White,40-49,50-59,0.4931640625,manual_check_low_confidence,True,False
+3-9,Male,East Asian,3-9,3-9,0.78759765625,manual_check_young_or_uncertain,True,False
+40-49,Female,Middle Eastern,40-49,30-39,0.5224609375,manual_check_low_confidence,True,False
+3-9,Female,East Asian,3-9,3-9,0.6318359375,manual_check_low_confidence,True,False
+30-39,Female,White,30-39,20-29,0.41015625,manual_check_low_confidence,True,False
+30-39,Male,Black,30-39,30-39,0.5068359375,manual_check_low_confidence,True,False
+3-9,Male,Middle Eastern,3-9,3-9,0.58349609375,manual_check_low_confidence,True,False
+30-39,Female,White,30-39,30-39,0.50146484375,manual_check_low_confidence,True,False
+20-29,Male,Latino_Hispanic,20-29,20-29,0.6025390625,manual_check_low_confidence,True,False
+50-59,Female,Indian,50-59,40-49,0.474365234375,manual_check_low_confidence,True,False
+20-29,Female,East Asian,20-29,20-29,0.75927734375,manual_check_young_or_uncertain,True,False
+30-39,Female,Black,30-39,30-39,0.43310546875,manual_check_low_confidence,True,False
+3-9,Female,East Asian,3-9,3-9,0.884765625,manual_check_young_or_uncertain,True,False
+10-19,Female,East Asian,10-19,20-29,0.4677734375,manual_check_low_confidence,True,False
+20-29,Male,Black,20-29,20-29,0.260498046875,manual_check_low_confidence,True,False
+0-2,Female,Southeast Asian,0-2,0-2,0.763671875,manual_check_young_or_uncertain,True,False
+3-9,Female,Indian,3-9,10-19,0.6396484375,manual_check_low_confidence,True,False
+30-39,Female,Black,30-39,10-19,0.403076171875,manual_check_low_confidence,True,False
+20-29,Female,Middle Eastern,20-29,20-29,0.62060546875,manual_check_low_confidence,True,False
+10-19,Male,Black,10-19,10-19,0.477294921875,manual_check_low_confidence,True,False
+40-49,Male,White,40-49,40-49,0.43017578125,manual_check_low_confidence,True,False
+30-39,Male,East Asian,30-39,40-49,0.346435546875,manual_check_low_confidence,True,False
+3-9,Male,Indian,3-9,3-9,0.79931640625,manual_check_young_or_uncertain,True,False
+3-9,Male,Black,3-9,10-19,0.306884765625,manual_check_low_confidence,True,False
+30-39,Male,White,30-39,30-39,0.455810546875,manual_check_low_confidence,True,False
+40-49,Male,White,40-49,50-59,0.421875,manual_check_low_confidence,True,False
+20-29,Female,East Asian,20-29,20-29,0.372802734375,manual_check_low_confidence,True,False
+20-29,Female,White,20-29,20-29,0.2261962890625,manual_check_low_confidence,True,False
+50-59,Female,Latino_Hispanic,50-59,40-49,0.498046875,manual_check_low_confidence,True,False
+20-29,Female,Indian,20-29,20-29,0.65576171875,manual_check_low_confidence,True,False
+30-39,Female,Indian,30-39,40-49,0.5869140625,manual_check_low_confidence,True,False
+50-59,Male,White,50-59,40-49,0.39208984375,manual_check_low_confidence,True,False
+40-49,Male,Black,40-49,40-49,0.497314453125,manual_check_low_confidence,True,False
+3-9,Male,Black,3-9,3-9,0.734375,manual_check_low_confidence,True,False
+20-29,Female,East Asian,20-29,20-29,0.56787109375,manual_check_low_confidence,True,False
+20-29,Female,Southeast Asian,20-29,20-29,0.458984375,manual_check_low_confidence,True,False
+40-49,Female,Latino_Hispanic,40-49,40-49,0.51708984375,manual_check_low_confidence,True,False
+10-19,Male,East Asian,10-19,10-19,0.35498046875,manual_check_low_confidence,True,False
+40-49,Male,Latino_Hispanic,40-49,30-39,0.51025390625,manual_check_low_confidence,True,False
+40-49,Female,Latino_Hispanic,40-49,30-39,0.42333984375,manual_check_low_confidence,True,False
+30-39,Male,Black,30-39,20-29,0.59765625,manual_check_low_confidence,True,False
+20-29,Female,Latino_Hispanic,20-29,20-29,0.6416015625,manual_check_low_confidence,True,False
+30-39,Male,Southeast Asian,30-39,30-39,0.505859375,manual_check_low_confidence,True,False
+3-9,Female,Black,3-9,3-9,0.6689453125,manual_check_low_confidence,True,False
+10-19,Female,Latino_Hispanic,10-19,10-19,0.388427734375,manual_check_low_confidence,True,False
+10-19,Male,Southeast Asian,10-19,10-19,0.75634765625,manual_check_young_or_uncertain,True,False
+20-29,Female,White,20-29,20-29,0.49853515625,manual_check_low_confidence,True,False
+30-39,Male,Indian,30-39,20-29,0.368896484375,manual_check_low_confidence,True,False
+30-39,Female,Indian,30-39,40-49,0.3857421875,manual_check_low_confidence,True,False
+30-39,Male,East Asian,30-39,30-39,0.50048828125,manual_check_low_confidence,True,False
+3-9,Female,Latino_Hispanic,3-9,3-9,0.9052734375,manual_check_young_or_uncertain,True,False
+40-49,Male,Indian,40-49,30-39,0.591796875,manual_check_low_confidence,True,False
+40-49,Male,East Asian,40-49,30-39,0.384521484375,manual_check_low_confidence,True,False
+30-39,Male,Black,30-39,30-39,0.61669921875,manual_check_low_confidence,True,False
+40-49,Male,Middle Eastern,40-49,30-39,0.5888671875,manual_check_low_confidence,True,False
+10-19,Male,Black,10-19,10-19,0.34716796875,manual_check_low_confidence,True,False
+30-39,Male,Black,30-39,30-39,0.56982421875,manual_check_low_confidence,True,False
+20-29,Female,Middle Eastern,20-29,10-19,0.397705078125,manual_check_low_confidence,True,False
+20-29,Female,East Asian,20-29,30-39,0.505859375,manual_check_low_confidence,True,False
+3-9,Male,Black,3-9,10-19,0.457275390625,manual_check_low_confidence,True,False
+30-39,Male,Latino_Hispanic,30-39,40-49,0.51220703125,manual_check_low_confidence,True,False
+10-19,Female,Indian,10-19,10-19,0.779296875,manual_check_young_or_uncertain,True,False
+0-2,Female,Latino_Hispanic,0-2,0-2,0.4384765625,manual_check_low_confidence,True,False
+20-29,Female,White,20-29,20-29,0.59521484375,manual_check_low_confidence,True,False
+20-29,Male,Latino_Hispanic,20-29,30-39,0.366943359375,manual_check_low_confidence,True,False
+20-29,Female,White,20-29,20-29,0.56640625,manual_check_low_confidence,True,False
+30-39,Male,Southeast Asian,30-39,30-39,0.4248046875,manual_check_low_confidence,True,False
+20-29,Female,East Asian,20-29,20-29,0.444091796875,manual_check_low_confidence,True,False
+3-9,Male,Middle Eastern,3-9,3-9,0.736328125,manual_check_low_confidence,True,False
+30-39,Male,Middle Eastern,30-39,30-39,0.40673828125,manual_check_low_confidence,True,False
+more than 70,Female,White,more than 70,more than 70,0.822265625,assistive_adult_bucket,False,False
+60-69,Female,White,60-69,50-59,0.401123046875,manual_check_low_confidence,True,False
+20-29,Male,Latino_Hispanic,20-29,30-39,0.39453125,manual_check_low_confidence,True,False
+10-19,Female,White,10-19,10-19,0.5888671875,manual_check_low_confidence,True,False
+20-29,Female,White,20-29,30-39,0.41357421875,manual_check_low_confidence,True,False
+30-39,Female,Middle Eastern,30-39,40-49,0.43798828125,manual_check_low_confidence,True,False
+10-19,Female,Southeast Asian,10-19,30-39,0.44140625,manual_check_low_confidence,True,False
+20-29,Female,Latino_Hispanic,20-29,20-29,0.488525390625,manual_check_low_confidence,True,False
+10-19,Female,Latino_Hispanic,10-19,20-29,0.5078125,manual_check_low_confidence,True,False
+20-29,Female,East Asian,20-29,10-19,0.53466796875,manual_check_low_confidence,True,False
+20-29,Female,Indian,20-29,30-39,0.359130859375,manual_check_low_confidence,True,False
+20-29,Male,Middle Eastern,20-29,20-29,0.45947265625,manual_check_low_confidence,True,False
+30-39,Female,East Asian,30-39,30-39,0.45703125,manual_check_low_confidence,True,False
+10-19,Female,Indian,10-19,3-9,0.5107421875,manual_check_low_confidence,True,False
+30-39,Male,East Asian,30-39,30-39,0.50048828125,manual_check_low_confidence,True,False
+20-29,Male,Southeast Asian,20-29,20-29,0.41259765625,manual_check_low_confidence,True,False
+40-49,Female,Black,40-49,40-49,0.35693359375,manual_check_low_confidence,True,False
+20-29,Female,Middle Eastern,20-29,20-29,0.509765625,manual_check_low_confidence,True,False
+3-9,Male,White,3-9,3-9,0.79541015625,manual_check_young_or_uncertain,True,False
+more than 70,Male,Indian,more than 70,more than 70,0.408935546875,manual_check_low_confidence,True,False
+3-9,Female,Latino_Hispanic,3-9,3-9,0.81787109375,manual_check_young_or_uncertain,True,False
+20-29,Male,Black,20-29,10-19,0.402099609375,manual_check_low_confidence,True,False
+40-49,Female,East Asian,40-49,10-19,0.43310546875,manual_check_low_confidence,True,False
+20-29,Female,Southeast Asian,20-29,20-29,0.416748046875,manual_check_low_confidence,True,False
+50-59,Female,White,50-59,50-59,0.60595703125,manual_check_low_confidence,True,False
+20-29,Male,East Asian,20-29,10-19,0.388427734375,manual_check_low_confidence,True,False
+50-59,Female,Latino_Hispanic,50-59,50-59,0.44921875,manual_check_low_confidence,True,False
+20-29,Male,White,20-29,20-29,0.5595703125,manual_check_low_confidence,True,False
+50-59,Male,White,50-59,60-69,0.80908203125,assistive_adult_bucket,False,False
+3-9,Male,Indian,3-9,3-9,0.767578125,manual_check_young_or_uncertain,True,False
+3-9,Female,Latino_Hispanic,3-9,3-9,0.7998046875,manual_check_young_or_uncertain,True,False
+30-39,Male,Middle Eastern,30-39,40-49,0.457275390625,manual_check_low_confidence,True,False
+more than 70,Male,East Asian,more than 70,more than 70,0.68359375,manual_check_low_confidence,True,False
+20-29,Female,Black,20-29,10-19,0.482666015625,manual_check_low_confidence,True,False
+50-59,Male,White,50-59,50-59,0.60107421875,manual_check_low_confidence,True,False
+60-69,Male,Indian,60-69,50-59,0.58935546875,manual_check_low_confidence,True,False
+3-9,Female,East Asian,3-9,3-9,0.6591796875,manual_check_low_confidence,True,False
+40-49,Male,Middle Eastern,40-49,50-59,0.77880859375,assistive_adult_bucket,False,False
+3-9,Male,Indian,3-9,3-9,0.6474609375,manual_check_low_confidence,True,False
+60-69,Male,East Asian,60-69,50-59,0.71533203125,manual_check_low_confidence,True,False
+50-59,Male,Southeast Asian,50-59,40-49,0.3388671875,manual_check_low_confidence,True,False
+0-2,Male,East Asian,0-2,0-2,0.88525390625,manual_check_young_or_uncertain,True,False
+20-29,Female,East Asian,20-29,20-29,0.51806640625,manual_check_low_confidence,True,False
+30-39,Female,White,30-39,30-39,0.3759765625,manual_check_low_confidence,True,False
+50-59,Female,Indian,50-59,50-59,0.425537109375,manual_check_low_confidence,True,False
+20-29,Female,Latino_Hispanic,20-29,20-29,0.42333984375,manual_check_low_confidence,True,False
+3-9,Female,Latino_Hispanic,3-9,3-9,0.72509765625,manual_check_low_confidence,True,False
+10-19,Male,Black,10-19,20-29,0.47021484375,manual_check_low_confidence,True,False
+40-49,Male,Latino_Hispanic,40-49,40-49,0.390380859375,manual_check_low_confidence,True,False
+3-9,Male,East Asian,3-9,3-9,0.82763671875,manual_check_young_or_uncertain,True,False
+40-49,Male,Southeast Asian,40-49,30-39,0.481689453125,manual_check_low_confidence,True,False
+20-29,Male,White,20-29,20-29,0.55615234375,manual_check_low_confidence,True,False
+50-59,Male,Latino_Hispanic,50-59,50-59,0.54052734375,manual_check_low_confidence,True,False
+40-49,Male,Latino_Hispanic,40-49,40-49,0.505859375,manual_check_low_confidence,True,False
+50-59,Female,Black,50-59,50-59,0.31640625,manual_check_low_confidence,True,False
+20-29,Female,East Asian,20-29,20-29,0.434814453125,manual_check_low_confidence,True,False
+40-49,Male,White,40-49,50-59,0.390869140625,manual_check_low_confidence,True,False
+30-39,Female,Southeast Asian,30-39,20-29,0.321533203125,manual_check_low_confidence,True,False
+50-59,Male,White,50-59,60-69,0.57568359375,manual_check_low_confidence,True,False
+40-49,Female,Latino_Hispanic,40-49,30-39,0.408935546875,manual_check_low_confidence,True,False
+30-39,Male,Black,30-39,40-49,0.517578125,manual_check_low_confidence,True,False
+3-9,Female,East Asian,3-9,3-9,0.421142578125,manual_check_low_confidence,True,False
+3-9,Female,Indian,3-9,10-19,0.3515625,manual_check_low_confidence,True,False
+20-29,Male,Southeast Asian,20-29,30-39,0.43994140625,manual_check_low_confidence,True,False
+20-29,Male,White,20-29,30-39,0.45703125,manual_check_low_confidence,True,False
+30-39,Female,Southeast Asian,30-39,30-39,0.47021484375,manual_check_low_confidence,True,False
+40-49,Female,Latino_Hispanic,40-49,40-49,0.6171875,manual_check_low_confidence,True,False
+40-49,Male,Black,40-49,40-49,0.5810546875,manual_check_low_confidence,True,False
+20-29,Female,Latino_Hispanic,20-29,10-19,0.4326171875,manual_check_low_confidence,True,False
+30-39,Male,White,30-39,50-59,0.419189453125,manual_check_low_confidence,True,False
+20-29,Female,Middle Eastern,20-29,20-29,0.52099609375,manual_check_low_confidence,True,False
+0-2,Male,Black,0-2,0-2,0.9130859375,manual_check_young_or_uncertain,True,False
+10-19,Male,Southeast Asian,10-19,10-19,0.35009765625,manual_check_low_confidence,True,False
+20-29,Female,Southeast Asian,20-29,40-49,0.384765625,manual_check_low_confidence,True,False
+3-9,Female,Latino_Hispanic,3-9,3-9,0.8662109375,manual_check_young_or_uncertain,True,False
+20-29,Male,Middle Eastern,20-29,20-29,0.5234375,manual_check_low_confidence,True,False
+50-59,Female,Middle Eastern,50-59,40-49,0.315185546875,manual_check_low_confidence,True,False
+30-39,Female,Southeast Asian,30-39,20-29,0.305908203125,manual_check_low_confidence,True,False
+20-29,Male,Latino_Hispanic,20-29,30-39,0.282470703125,manual_check_low_confidence,True,False
+20-29,Female,White,20-29,30-39,0.404541015625,manual_check_low_confidence,True,False
+20-29,Female,Indian,20-29,30-39,0.2490234375,manual_check_low_confidence,True,False
+20-29,Female,Middle Eastern,20-29,20-29,0.74755859375,manual_check_low_confidence,True,False
+10-19,Female,East Asian,10-19,10-19,0.3291015625,manual_check_low_confidence,True,False
+0-2,Female,Southeast Asian,0-2,0-2,0.91650390625,manual_check_young_or_uncertain,True,False
+20-29,Female,Southeast Asian,20-29,30-39,0.397216796875,manual_check_low_confidence,True,False
+3-9,Female,East Asian,3-9,3-9,0.73974609375,manual_check_low_confidence,True,False
+3-9,Male,Latino_Hispanic,3-9,10-19,0.55712890625,manual_check_low_confidence,True,False
+50-59,Male,Indian,50-59,60-69,0.50927734375,manual_check_low_confidence,True,False
+10-19,Female,White,10-19,20-29,0.43115234375,manual_check_low_confidence,True,False
+3-9,Male,East Asian,3-9,3-9,0.84619140625,manual_check_young_or_uncertain,True,False
+3-9,Male,Southeast Asian,3-9,3-9,0.53271484375,manual_check_low_confidence,True,False
+20-29,Male,Southeast Asian,20-29,20-29,0.28466796875,manual_check_low_confidence,True,False
+20-29,Female,Indian,20-29,20-29,0.4541015625,manual_check_low_confidence,True,False
+10-19,Male,East Asian,10-19,20-29,0.34130859375,manual_check_low_confidence,True,False
+20-29,Male,Southeast Asian,20-29,20-29,0.544921875,manual_check_low_confidence,True,False
+20-29,Female,East Asian,20-29,20-29,0.38671875,manual_check_low_confidence,True,False
+3-9,Male,Middle Eastern,3-9,3-9,0.84130859375,manual_check_young_or_uncertain,True,False
+3-9,Male,Black,3-9,20-29,0.31396484375,manual_check_low_confidence,True,False
+10-19,Male,Black,10-19,3-9,0.54833984375,manual_check_low_confidence,True,False
+30-39,Male,Middle Eastern,30-39,30-39,0.54541015625,manual_check_low_confidence,True,False
+10-19,Male,Latino_Hispanic,10-19,10-19,0.67431640625,manual_check_low_confidence,True,False
+3-9,Male,Black,3-9,3-9,0.70751953125,manual_check_low_confidence,True,False
+30-39,Male,White,30-39,20-29,0.5654296875,manual_check_low_confidence,True,False
+10-19,Male,Middle Eastern,10-19,20-29,0.57177734375,manual_check_low_confidence,True,False
+40-49,Female,Black,40-49,50-59,0.364990234375,manual_check_low_confidence,True,False
+60-69,Male,Latino_Hispanic,60-69,60-69,0.7998046875,assistive_adult_bucket,False,False
+20-29,Female,Black,20-29,40-49,0.22119140625,manual_check_low_confidence,True,False
+40-49,Male,Middle Eastern,40-49,50-59,0.355224609375,manual_check_low_confidence,True,False
+30-39,Female,Indian,30-39,30-39,0.48193359375,manual_check_low_confidence,True,False
+3-9,Female,Black,3-9,3-9,0.439208984375,manual_check_low_confidence,True,False
+40-49,Female,White,40-49,40-49,0.348876953125,manual_check_low_confidence,True,False
+60-69,Female,Indian,60-69,50-59,0.54736328125,manual_check_low_confidence,True,False
+20-29,Female,Southeast Asian,20-29,20-29,0.323974609375,manual_check_low_confidence,True,False
+40-49,Male,Latino_Hispanic,40-49,30-39,0.66796875,manual_check_low_confidence,True,False
+30-39,Female,White,30-39,20-29,0.5771484375,manual_check_low_confidence,True,False
+3-9,Male,Black,3-9,3-9,0.46484375,manual_check_low_confidence,True,False
+20-29,Male,Indian,20-29,40-49,0.4580078125,manual_check_low_confidence,True,False
+3-9,Male,East Asian,3-9,3-9,0.8154296875,manual_check_young_or_uncertain,True,False
+3-9,Male,Middle Eastern,3-9,3-9,0.783203125,manual_check_young_or_uncertain,True,False
+30-39,Female,Indian,30-39,40-49,0.3515625,manual_check_low_confidence,True,False
+30-39,Male,Latino_Hispanic,30-39,20-29,0.5322265625,manual_check_low_confidence,True,False
+30-39,Female,East Asian,30-39,30-39,0.285888671875,manual_check_low_confidence,True,False
+30-39,Male,Latino_Hispanic,30-39,30-39,0.40478515625,manual_check_low_confidence,True,False
+3-9,Female,Indian,3-9,3-9,0.744140625,manual_check_low_confidence,True,False
+20-29,Male,East Asian,20-29,40-49,0.273193359375,manual_check_low_confidence,True,False
+30-39,Male,Southeast Asian,30-39,20-29,0.445068359375,manual_check_low_confidence,True,False
+0-2,Male,White,0-2,0-2,0.98388671875,manual_check_young_or_uncertain,True,False
+30-39,Male,Middle Eastern,30-39,20-29,0.4208984375,manual_check_low_confidence,True,False
+30-39,Female,Southeast Asian,30-39,10-19,0.23779296875,manual_check_low_confidence,True,False
+30-39,Male,Black,30-39,40-49,0.474365234375,manual_check_low_confidence,True,False
+20-29,Male,Middle Eastern,20-29,20-29,0.51025390625,manual_check_low_confidence,True,False
+50-59,Male,Black,50-59,60-69,0.56787109375,manual_check_low_confidence,True,False
+30-39,Male,Southeast Asian,30-39,30-39,0.39892578125,manual_check_low_confidence,True,False
+50-59,Female,Middle Eastern,50-59,60-69,0.67822265625,manual_check_low_confidence,True,False
+30-39,Male,Southeast Asian,30-39,30-39,0.452880859375,manual_check_low_confidence,True,False
+10-19,Female,White,10-19,10-19,0.417724609375,manual_check_low_confidence,True,False
+3-9,Male,Middle Eastern,3-9,3-9,0.71630859375,manual_check_low_confidence,True,False
+10-19,Male,Black,10-19,20-29,0.5205078125,manual_check_low_confidence,True,False
+40-49,Female,Indian,40-49,40-49,0.41943359375,manual_check_low_confidence,True,False
+50-59,Male,White,50-59,50-59,0.5859375,manual_check_low_confidence,True,False
+30-39,Male,Southeast Asian,30-39,20-29,0.283447265625,manual_check_low_confidence,True,False
+3-9,Female,Black,3-9,3-9,0.287353515625,manual_check_low_confidence,True,False
+3-9,Male,White,3-9,3-9,0.58544921875,manual_check_low_confidence,True,False
+20-29,Female,White,20-29,20-29,0.34619140625,manual_check_low_confidence,True,False
+10-19,Male,White,10-19,10-19,0.417236328125,manual_check_low_confidence,True,False
+30-39,Male,Southeast Asian,30-39,30-39,0.44287109375,manual_check_low_confidence,True,False
+20-29,Female,Latino_Hispanic,20-29,20-29,0.673828125,manual_check_low_confidence,True,False
+40-49,Male,White,40-49,40-49,0.392578125,manual_check_low_confidence,True,False
+10-19,Female,East Asian,10-19,20-29,0.68994140625,manual_check_low_confidence,True,False
+10-19,Female,Black,10-19,10-19,0.5380859375,manual_check_low_confidence,True,False
+30-39,Female,Southeast Asian,30-39,20-29,0.51220703125,manual_check_low_confidence,True,False
+20-29,Female,East Asian,20-29,20-29,0.5029296875,manual_check_low_confidence,True,False
+30-39,Female,Middle Eastern,30-39,30-39,0.5185546875,manual_check_low_confidence,True,False
+20-29,Female,East Asian,20-29,20-29,0.5546875,manual_check_low_confidence,True,False
+30-39,Female,Indian,30-39,20-29,0.4033203125,manual_check_low_confidence,True,False
+10-19,Male,White,10-19,20-29,0.428955078125,manual_check_low_confidence,True,False
+40-49,Female,Black,40-49,40-49,0.445556640625,manual_check_low_confidence,True,False
+20-29,Male,Black,20-29,20-29,0.35205078125,manual_check_low_confidence,True,False
+30-39,Female,White,30-39,30-39,0.430908203125,manual_check_low_confidence,True,False
+60-69,Male,Indian,60-69,60-69,0.61962890625,manual_check_low_confidence,True,False
+10-19,Female,Middle Eastern,10-19,30-39,0.379638671875,manual_check_low_confidence,True,False
+40-49,Male,East Asian,40-49,40-49,0.50146484375,manual_check_low_confidence,True,False
+3-9,Female,Southeast Asian,3-9,3-9,0.79736328125,manual_check_young_or_uncertain,True,False
+20-29,Female,Indian,20-29,20-29,0.461181640625,manual_check_low_confidence,True,False
+10-19,Male,Black,10-19,10-19,0.43798828125,manual_check_low_confidence,True,False
+10-19,Male,Southeast Asian,10-19,10-19,0.84716796875,manual_check_young_or_uncertain,True,False
+20-29,Male,East Asian,20-29,20-29,0.716796875,manual_check_low_confidence,True,False
+60-69,Male,Southeast Asian,60-69,40-49,0.3759765625,manual_check_low_confidence,True,False
+10-19,Female,Black,10-19,30-39,0.384033203125,manual_check_low_confidence,True,False
+3-9,Male,Southeast Asian,3-9,3-9,0.533203125,manual_check_low_confidence,True,False
+30-39,Female,Latino_Hispanic,30-39,20-29,0.48193359375,manual_check_low_confidence,True,False
+10-19,Male,Middle Eastern,10-19,10-19,0.56201171875,manual_check_low_confidence,True,False
+20-29,Female,Latino_Hispanic,20-29,20-29,0.61669921875,manual_check_low_confidence,True,False
+20-29,Female,Southeast Asian,20-29,10-19,0.40771484375,manual_check_low_confidence,True,False
+30-39,Female,Southeast Asian,30-39,20-29,0.541015625,manual_check_low_confidence,True,False
+30-39,Female,Indian,30-39,30-39,0.45263671875,manual_check_low_confidence,True,False
+50-59,Female,Latino_Hispanic,50-59,60-69,0.4755859375,manual_check_low_confidence,True,False
+60-69,Female,Latino_Hispanic,60-69,60-69,0.275390625,manual_check_low_confidence,True,False
+30-39,Male,Latino_Hispanic,30-39,30-39,0.66015625,manual_check_low_confidence,True,False
+10-19,Male,Latino_Hispanic,10-19,10-19,0.32177734375,manual_check_low_confidence,True,False
+10-19,Female,Southeast Asian,10-19,10-19,0.77001953125,manual_check_young_or_uncertain,True,False
+40-49,Male,East Asian,40-49,40-49,0.384765625,manual_check_low_confidence,True,False
+60-69,Male,Indian,60-69,60-69,0.7158203125,manual_check_low_confidence,True,False
+50-59,Male,East Asian,50-59,60-69,0.7744140625,assistive_adult_bucket,False,False
+30-39,Male,Middle Eastern,30-39,30-39,0.46142578125,manual_check_low_confidence,True,False
+40-49,Female,Indian,40-49,10-19,0.25146484375,manual_check_low_confidence,True,False
+60-69,Male,Middle Eastern,60-69,60-69,0.62744140625,manual_check_low_confidence,True,False
+20-29,Female,East Asian,20-29,20-29,0.67431640625,manual_check_low_confidence,True,False
+50-59,Male,White,50-59,50-59,0.476806640625,manual_check_low_confidence,True,False
+3-9,Male,Middle Eastern,3-9,40-49,0.421142578125,manual_check_low_confidence,True,False
+3-9,Male,Black,3-9,10-19,0.464599609375,manual_check_low_confidence,True,False
+20-29,Male,Indian,20-29,20-29,0.41552734375,manual_check_low_confidence,True,False
+30-39,Male,Latino_Hispanic,30-39,30-39,0.318603515625,manual_check_low_confidence,True,False
+10-19,Male,Middle Eastern,10-19,3-9,0.62255859375,manual_check_low_confidence,True,False
+40-49,Male,East Asian,40-49,30-39,0.45849609375,manual_check_low_confidence,True,False
+0-2,Male,East Asian,0-2,0-2,0.9609375,manual_check_young_or_uncertain,True,False
